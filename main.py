@@ -1,8 +1,8 @@
-"""Exact minimum spanning tree weight, as fast as pure Python allows.
+"""Exact minimum spanning tree weight, fast in pure Python.
 
 Reads one graph from /input/<id>.in (first line ``n m``, then ``m`` lines
 ``u v w``) and writes the MST total weight, or -1 when the graph is not
-connected, to /output/<id>.out.  Weights reach 2**62 - 1 and the answer
+connected, to /output/<id>.out.  Weights reach 2**62 - 1; the answer
 passes 2**63, so everything stays in exact Python integers.
 
 Kruskal's algorithm, with the constant factors squeezed:
